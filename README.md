@@ -40,10 +40,15 @@ I am a Data Engineer and AI enthusiast experienced in designing cloud-based pipe
 
 # 💻 Tech Stack  
 **Cloud & Data Platforms**: Microsoft Azure, Azure Data Factory (ADF), Azure Databricks, Azure SQL Database, Azure Data Lake Storage (ADLS), Azure Synapse Analytics, S3 Storage  
+
 **Data Engineering**: ETL Pipeline Development, Data Lakehouse, Delta Lake, Medallion Architecture (Bronze–Silver–Gold), Data Warehousing (DWH), Data Profiling, Data Quality Management, Monitoring & Alerting, Power BI
+
 **Programming & Query Languages**: Python, PySpark, SQL, Teradata SQL, Object-Oriented Programming (OOP), Data Structures & Algorithms  
+
 **Data Integration & Workflow Orchestration**: Apache Airflow, Azure Data Factory, SQL Server Integration Services (SSIS), Power Automate
+
 **DevOps & Infrastructure**: Git, Azure Repos, Azure Pipelines (CI/CD), Terraform, Docker, Kubernetes, Harbor Container Registry
+
 **Machine Learning & AI**: Scikit-learn, TensorFlow, PyTorch, NLP (NLTK, spaCy, VADER, TextBlob), Generative AI, LLMs, Retrieval-Augmented Generation (RAG), FAISS, OpenAI APIs (Whisper), Feature Engineering, Hyperparameter Tuning, Sentiment Analysis, Agentic AI, MCP Integration, CVAT
 
 > *"Let’s harness the power of code, data, and technology to build solutions that make the world a better place"* 🌟💻🌱🤝
